@@ -1,0 +1,9 @@
+streamlit==1.66.1
+pymongo
+dnspython
+pandas
+plotly
+python-dotenv
+requests
+psycopg2-binary
+reportlab
